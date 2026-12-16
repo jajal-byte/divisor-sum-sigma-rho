@@ -29,7 +29,7 @@ def is_prime(n):
             return False
     return True
 
-# Brent cycle search; batched gcd; q accumulated in blocks of 8
+# Brent cycle search; gcd batched every 128 steps; q in blocks of 8
 def rho(n):
     c = 1
     while True:
