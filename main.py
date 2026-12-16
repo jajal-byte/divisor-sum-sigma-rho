@@ -1,4 +1,4 @@
-"""Sigma(X) for X<2^62: primorial strip, Miller-Rabin, Pollard p-1, Brent rho."""
+"""Sigma(X), X<2^62: primorial strip, Miller-Rabin, Pollard p-1, Brent rho."""
 import os
 from math import gcd, isqrt
 
@@ -29,6 +29,7 @@ def is_prime(n):
             return False
     return True
 
+# Brent cycle search, batched gcd, q accumulated in blocks of 8
 def rho(n):
     c = 1
     while True:
